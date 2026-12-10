@@ -39,3 +39,4 @@ Edit `src/data.js`:
 - Update internship dates and certification names to match your documents.
 
 The contact section currently opens the visitor's email app using a `mailto:` link. For a backend-free form, connect EmailJS and add your public configuration.
+"# MY_PORTFOLIO" 
