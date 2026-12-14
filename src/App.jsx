@@ -181,6 +181,7 @@ function Journey() {
   );
 }
 
+
 function Contact() {
   return (
     <section className="section-shell section-pad contact-section" id="contact">
