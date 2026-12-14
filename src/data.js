@@ -13,6 +13,7 @@ export const profile = {
     "Computer Science Engineering graduate passionate about Artificial Intelligence, Machine Learning and Generative AI. I enjoy building AI-powered applications, working with language models, and connecting intelligent systems with practical products."
 };
 
+
 export const skills = [
   { group: "AI & Generative AI", items: ["Machine Learning", "Generative AI", "LLMs", "RAG", "Prompt Engineering", "NLP", "AI Agents", "LangChain", "LangGraph"] },
   { group: "Programming", items: ["Python", "SQL", "JavaScript", "Java (Basics)"] },
